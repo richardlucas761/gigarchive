@@ -62,6 +62,7 @@ Some gig photos are on my [Flickr](https://www.flickr.com/photos/196406726@N06/)
 |1105|Rescue Rooms|Messa, The Night Eternal|
 |1106|Liquid Light|The Moth Gatherer, The Grey, Pleb, Shrykull|
 |1127|The Old Bus Depot|F. Emasculata, Grail Guard, Mysterious Maniac|
+|1128|The Old Cold Store|Yur Mum, KEE, PollyPikPocketz|
 
 ## 2025
 
