@@ -8,7 +8,7 @@ Bands in reverse order of appearance, headline acts first.
 
 ## Photos
 
-Some gig photos are on my [Flickr](https://www.flickr.com/photos/196406726@N06/) page.
+Some gig photos are on my [Flickr](https://www.flickr.com/photos/196406726@N06/) page or on my [Instagram](https://www.instagram.com/richard761fb/) page.
 
 ## 2026
 
