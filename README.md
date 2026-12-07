@@ -64,6 +64,7 @@ Some gig photos are on my [Flickr](https://www.flickr.com/photos/196406726@N06/)
 |1127|The Old Bus Depot|F. Emasculata, Grail Guard, Mysterious Maniac|
 |1128|The Old Cold Store|Yur Mum, KEE, PollyPikPocketz|
 |1129|The Old Cold Store|Margrets Milk Machine, Plutonium Underdogs, Poundland, Rhythm Eaters|
+|1205|Saltbox|Evergrey, Ignea, Stellar Circuits|
 
 ## 2025
 
