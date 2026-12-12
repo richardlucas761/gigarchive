@@ -65,6 +65,7 @@ Some gig photos are on my [Flickr](https://www.flickr.com/photos/196406726@N06/)
 |1128|The Old Cold Store|Yur Mum, KEE, PollyPikPocketz|
 |1129|The Old Cold Store|Margrets Milk Machine, Plutonium Underdogs, Poundland, Rhythm Eaters|
 |1205|Saltbox|Evergrey, Ignea, Stellar Circuits|
+|1211|Rescue Rooms|Slift, Hey Colossus|
 
 ## 2025
 
